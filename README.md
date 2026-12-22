@@ -39,7 +39,7 @@ Requirements: Python 3.10+ and PostgreSQL.
 
 1. **Clone and enter the project**
    ```bash
-   git clone <your-repo-url>
+   git clone https://github.com/Aakashv34/ticket-management-system
    cd Ticket_Management_System
    ```
 
