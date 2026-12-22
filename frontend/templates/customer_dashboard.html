@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Customer Dashboard</title>
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+  <nav>
+    <strong>Customer Dashboard</strong>
+    <div><span id="who"></span><button class="secondary" onclick="logout()">Logout</button></div>
+  </nav>
+
+  <main>
+    <section class="panel">
+      <h2 id="form-title">Create a new ticket</h2>
+      <form id="ticket-form">
+        <label>Title <input type="text" id="title" required></label>
+        <label>Description <textarea id="description" rows="4" required></textarea></label>
+        <div class="row">
+          <button type="submit" id="save-btn">Submit ticket</button>
+          <button type="button" id="cancel-btn" class="secondary" hidden>Cancel edit</button>
+        </div>
+        <p id="form-message" class="message"></p>
+      </form>
+    </section>
+
+    <section class="panel">
+      <div class="row" style="justify-content: space-between;">
+        <h2>My tickets</h2>
+        <select id="status-filter">
+          <option value="">All statuses</option>
+          <option value="open">Open</option>
+          <option value="in_progress">In progress</option>
+          <option value="resolved">Resolved</option>
+          <option value="closed">Closed</option>
+        </select>
+      </div>
+      <p id="list-message" class="message"></p>
+      <table>
+        <thead>
+          <tr><th>ID</th><th>Title</th><th>Status</th><th>Priority</th><th>Category</th><th>Created</th><th>Actions</th></tr>
+        </thead>
+        <tbody id="ticket-body"></tbody>
+      </table>
+    </section>
+  </main>
+
+  <script src="/static/js/api.js"></script>
+  <script src="/static/js/customer.js"></script>
+</body>
+</html>

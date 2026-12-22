@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Support Tickets - Login</title>
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body class="center">
+  <div class="card">
+    <h1>Support Ticket System</h1>
+
+    <form id="login-form">
+      <h2>Login</h2>
+      <label>Username <input type="text" id="login-username" required></label>
+      <label>Password <input type="password" id="login-password" required></label>
+      <button type="submit" id="login-btn">Login</button>
+      <p class="link">New customer? <a href="#" id="show-register">Create an account</a></p>
+    </form>
+
+    <form id="register-form" hidden>
+      <h2>Create customer account</h2>
+      <label>Username <input type="text" id="reg-username" required></label>
+      <label>Email <input type="email" id="reg-email" required></label>
+      <label>Password <input type="password" id="reg-password" required></label>
+      <button type="submit" id="register-btn">Register</button>
+      <p class="link">Already registered? <a href="#" id="show-login">Back to login</a></p>
+    </form>
+
+    <p id="message" class="message"></p>
+  </div>
+
+  <script src="/static/js/api.js"></script>
+  <script src="/static/js/login.js"></script>
+</body>
+</html>
